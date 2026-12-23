@@ -1,0 +1,65 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+/test-results/
+/playwright-report/
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+!.env.example
+
+# vercel / cloudflare / local sqlite
+.vercel
+/.open-next/
+/.wrangler/
+/data/
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+# Local backups - do not upload
+/backups/
+
+# Admin dashboard - keep local, do not push
+/src/app/admin/
+/src/app/api/admin/
+/src/components/admin/
+/src/lib/server/admin-auth.ts
+/src/lib/server/admin-orders.ts
+/tests/api/admin.spec.ts
+/tests/unit/admin-operations.test.ts
+
+# Internal development files
+/AGENTS.md
+/ITERATE_HANDOFF.md
+/docs/
+/scripts/

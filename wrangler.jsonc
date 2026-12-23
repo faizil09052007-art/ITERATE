@@ -1,0 +1,31 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "main": ".open-next/worker.js",
+  "name": "iterate-web",
+  "compatibility_date": "2025-12-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "iterate-catalog",
+      "database_id": "45ba6d0d-8d09-4d3d-8ff2-8e67b32ad9b6",
+      "migrations_dir": "d1/migrations"
+    }
+  ],
+  "vars": {
+    "NEXT_PUBLIC_APP_URL": "https://iterate-web.iterate-web.workers.dev",
+    "FREE_SHIPPING_THRESHOLD_INR": "2999",
+    "STANDARD_SHIPPING_INR": "149",
+    "NEXT_PUBLIC_FREE_SHIPPING_THRESHOLD_INR": "2999",
+    "NEXT_PUBLIC_STANDARD_SHIPPING_INR": "149",
+    "NEXT_PUBLIC_BUSINESS_CONTACT_PHONE": "+91 7339550013",
+    "NEXT_PUBLIC_BUSINESS_WHATSAPP_NUMBER": "+91 7339550013",
+    "NEXT_PUBLIC_BUSINESS_WHATSAPP_HREF": "https://wa.me/917339550013",
+    "NEXT_PUBLIC_BUSINESS_INSTAGRAM_HANDLE": "@zaazuu",
+    "NEXT_PUBLIC_BUSINESS_INSTAGRAM_HREF": "https://www.instagram.com/zaazuu_._._?jplx=ZzJhcDlwOHRubDZ4&utm_source=qr"
+  }
+}
